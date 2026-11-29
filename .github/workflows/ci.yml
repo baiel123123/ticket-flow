@@ -9,6 +9,13 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+
+    service:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD:
+
     steps:
       - uses: actions/checkout@v7
 
